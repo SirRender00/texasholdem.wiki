@@ -30,6 +30,11 @@ v1.0.0 will feature basic functionality, tests, and a basic text GUI.
 - `game.chips_to_call(i)` returns how many chips player `i` needs to call.
 - `game.chips_at_stake(i)` returns how many chips player `i` could win.
 
+### Game History
+- `texasholdem.game.History` object
+- Contains seed for the given hand, button locations, player information, player actions
+- Can replay with `game.replay_hand(history)` iterator
+
 ## GUI Module
 - `texasholdem.text_gui.TextGUI` Text-based GUI
     - `print_state(game)` prints the current state of `game`.
