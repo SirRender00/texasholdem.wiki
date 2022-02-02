@@ -31,9 +31,9 @@ v1.0.0 will feature basic functionality, tests, and a basic text GUI.
 - `game.chips_at_stake(i)` returns how many chips player `i` could win.
 
 ### Game History
-- `texasholdem.game.History` object
-- Contains seed for the given hand, button locations, player information, player actions
-- Can replay with `game.replay_hand(history)` iterator
+- `TexasHoldEm` class has two history methods:
+     - Class method `export_history(path)` writes the current history to a human-readable file in a minimalist format.
+     - Static method `import_history(path)` reads the given history file and returns an iterator over the game as it happened.
 
 ## GUI Module
 - `texasholdem.text_gui.TextGUI` Text-based GUI
