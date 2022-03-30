@@ -7,10 +7,14 @@ We welcome any developer who enjoys the package enough to contribute! Please mes
 
 # Local Developing & Testing
 
+# Definition of Done
+
 # Releasing a New Version
 
 ## Release Branches
 
 ## Release Process
+
+### Version Tagging
 
 ## Releasing a Fix & Backporting It
