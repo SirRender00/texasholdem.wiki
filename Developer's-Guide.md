@@ -1,4 +1,4 @@
-Welcome to the texasholdem developer's guide!
+Welcome to the **texasholdem** developer's guide!
 
 # Contributing
 Want a new feature, found a bug, or have questions? Feel free to add to our issue board on Github! [Open Issues](https://github.com/SirRender00/texasholdem/issues).
