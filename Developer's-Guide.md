@@ -10,9 +10,18 @@ We prefer using [poetry](https://python-poetry.org/docs/ for building, testing, 
 
 ## Build & Test
 Update the `poetry.lock` file and install the project with
-
 ```bash
 poetry update
+```
+
+To test the package
+```bash
+poetry run pytest
+```
+
+To lint the package
+```bash
+poetry run pylint texasholdem test
 ```
 
 ## Branching Model
