@@ -17,6 +17,8 @@ We welcome any developer who enjoys the package enough to contribute! Please mes
 
 ## Release Process
 
-### Version Tagging
+### Version Bumping
+
+### Git Version Tagging
 
 ## Fixes & Backports
