@@ -7,7 +7,7 @@ We welcome any developer who enjoys the package enough to contribute! Please mes
 
 # Local Developing & Testing
 
-## Local Build
+## Build & Test
 
 ## Branching Model
 
