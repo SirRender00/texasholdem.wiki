@@ -13,6 +13,8 @@ We welcome any developer who enjoys the package enough to contribute! Please mes
 
 ## Adding a New Feature
 
+### Definition of Done
+
 # Releasing a New Version
 
 ## Release Process
