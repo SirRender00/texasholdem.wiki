@@ -21,7 +21,7 @@ poetry run pytest
 
 To lint the package
 ```bash
-poetry run pylint texasholdem test
+poetry run pylint texasholdem/ test/
 ```
 
 ## Branching Model
