@@ -66,7 +66,7 @@ Say after we have just released `0.7.0`, we need fix a bug in version `0.6.2` (g
 
 1. Create a fix based off the `0.6` release branch (which should have the tag `0.6.2` on the latest commit)
 2. Wait until your fix branch has completed the Github checks.
-__a. Create PRs with the fix against all branches >= `0.6` and including `main`
-__b. For each PR and branch, add a version bump commit for that branch (e.g.`0.6.2` -> `0.6.3` for the `0.6` branch, `0.7.{n}` -> `0.7.{n+1}` for the `0.7` branch. **DO NOT VERSION BUMP THE MASTER BRANCH.**
-__c. Merge the PRs once all the checks complete
+  a. Create PRs with the fix against all branches >= `0.6` and including `main`
+  b. For each PR and branch, add a version bump commit for that branch (e.g.`0.6.2` -> `0.6.3` for the `0.6` branch, `0.7.{n}` -> `0.7.{n+1}` for the `0.7` branch. **DO NOT VERSION BUMP THE MASTER BRANCH.**
+  c. Merge the PRs once all the checks complete
 3. Create Github releases for each release branch with the corresponding release number.
