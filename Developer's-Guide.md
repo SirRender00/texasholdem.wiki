@@ -62,7 +62,7 @@ The following places in the package should be version bumped:
 Note: we are working on making this an automatic process.
 
 ## Fixes & Backports
-Say after we have just released `0.7.0`, we need fix a bug in version `0.6.2` (generating `0.6.3`). We would go through the following steps:
+Say after we have just released `0.7.0`, we need to fix a bug introduced in version `0.6.2`. We would go through the following steps:
 
 1. Create a fix based off the `0.6` release branch (which should have the tag `0.6.2` on the latest commit)
 2. Wait until your fix branch has completed the Github checks.
