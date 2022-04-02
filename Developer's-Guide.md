@@ -42,7 +42,7 @@ When a PR is opened, we require the following in order to merge:
 # Releasing a New Version
 
 ## Release Process
-Say the current version of the package in [pypi](https://pypi.org/project/texasholdem/) is `0.6.2` and we want to release `0.7.0`.
+Say the current version of the package in [pypi](https://pypi.org/project/texasholdem/) is `0.6.2` and we want to release `0.7.0`. By convention, the versioning of the package should already be setup (See 
 
 ### Release Version in Github
 
