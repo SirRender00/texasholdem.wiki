@@ -39,10 +39,9 @@ When a PR is opened, we require the following in order to merge:
 - 1 approving review has been made
 - All status checks pass
 
-# Releasing a New Version
+# Release Process
 
-## Release Process
-### Release a New Version
+## Release a New Version
 Say the current version of the package in [pypi](https://pypi.org/project/texasholdem/) is `0.6.2` and we want to release `0.7.0`. By convention, the versioning of the package should already be setup (See [version bumping](https://github.com/SirRender00/texasholdem/wiki/Developer's-Guide#version-bumping)).
 
 Then, we take the following steps:
@@ -53,7 +52,7 @@ Then, we take the following steps:
     a. Make sure to review the changes since the last version and update the change log in the release.
 3. Publish the release which should automatically upload to pypi via Github actions. 
 
-### Version Bumping
+## Version Bumping
 The following places in the package should be version bumped:
 
 1. `pyproject.toml`.
@@ -62,4 +61,12 @@ The following places in the package should be version bumped:
 
 Note: we are working on making this an automatic process.
 
-### Fixes & Backports
+## Fixes & Backports
+Say after we have just released `0.7.0`, we need fix a bug in version `0.6.2` (generating `0.6.3`). We would go through the following steps:
+
+1. Create a fix based off the `0.6` release branch (which should have the tag `0.6.2` on the latest commit)
+2. Wait until your fix branch has completed the Github checks.
+    a. Create PRs with the fix against all branches >= `0.6` and including `main`
+    b. For each PR and branch, add a version bump commit for that branch (e.g.`0.6.2` -> `0.6.3` for the `0.6` branch, `0.7.{n}` -> `0.7.{n+1}` for the `0.7` branch. **DO NOT VERSION BUMP THE MASTER BRANCH.**
+    c. Merge the PRs once all the checks complete
+3. Create Github releases for each release branch with the corresponding release number.
