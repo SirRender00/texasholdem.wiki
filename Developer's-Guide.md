@@ -42,11 +42,24 @@ When a PR is opened, we require the following in order to merge:
 # Releasing a New Version
 
 ## Release Process
-Say the current version of the package in [pypi](https://pypi.org/project/texasholdem/) is `0.6.2` and we want to release `0.7.0`. By convention, the versioning of the package should already be setup (See 
+### Release a New Version
+Say the current version of the package in [pypi](https://pypi.org/project/texasholdem/) is `0.6.2` and we want to release `0.7.0`. By convention, the versioning of the package should already be setup (See [version bumping](https://github.com/SirRender00/texasholdem/wiki/Developer's-Guide#version-bumping)).
 
-### Release Version in Github
+Then, we take the following steps:
+
+0. Bump all the versions in the package to the *next* release number (e.g. `0.8.0`) for the *next* release process (See [version bumping](https://github.com/SirRender00/texasholdem/wiki/Developer's-Guide#version-bumping) for all the places that need a version bump.)
+1. Push the commit behind the bump commit of the `main` branch to the new release branch `0.7`.
+2. Create a Github release, tagging the HEAD of the `0.7` branch with the new tag `0.7.0`.
+    a. Make sure to review the changes since the last version and update the change log in the release.
+3. Publish the release which should automatically upload to pypi via Github actions. 
 
 ### Version Bumping
-The version numbers in the package should already be set at this point.
+The following places in the package should be version bumped:
 
-## Fixes & Backports
+1. `pyproject.toml`.
+1. `README.md` has a few spots in the overview of the package to bump, all in links and text.
+2. `docs/conf.py` under the `release` variable.
+
+Note: we are working on making this an automatic process.
+
+### Fixes & Backports
