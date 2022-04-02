@@ -64,8 +64,8 @@ Note: we are working on making this an automatic process.
 ## Fixes & Backports
 Say after we have just released `0.7.0`, we need to fix a bug introduced in version `0.6.2`. We would go through the following steps:
 
-1. Create a fix based off the `0.6` release branch (which should have the tag `0.6.2` on the latest commit)
-2. Wait until your fix branch has completed the Github checks.
+1. Create a fix based off the `0.6` release branch (which should have the tag `0.6.2` on the latest commit) and create a PR against the same.
+2. Wait until your fix PR has completed the Github checks.
     1. Create PRs with the fix cherry-picked against all release branches >= `0.6` and including `main`.
     2. For each release branch / PR, add a version bump commit for that branch (e.g.`0.6.2` -> `0.6.3` for the `0.6` branch, `0.7.{n}` -> `0.7.{n+1}` for the `0.7` branch. **DO NOT VERSION BUMP THE MAIN BRANCH.**
     3. Merge the PRs once all the checks complete.
