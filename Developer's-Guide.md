@@ -47,7 +47,7 @@ Say the current version of the package in [pypi](https://pypi.org/project/texash
 Then, we take the following steps:
 
 0. Bump all the versions in the package to the *next* release number (e.g. `0.8.0`) for the *next* release process (See [version bumping](https://github.com/SirRender00/texasholdem/wiki/Developer's-Guide#version-bumping) for all the places that need a version bump.)
-1. Push the commit behind the bump commit of the `main` branch to the new release branch `0.7`.
+1. Push the commit right behind the version bump commit of the `main` branch to the new release branch `0.7`.
 2. Create a Github release, tagging the HEAD of the `0.7` branch with the new tag `0.7.0`.
     a. Make sure to review the changes since the last version and update the change log in the release.
 3. Publish the release which should automatically upload to pypi via Github actions. 
