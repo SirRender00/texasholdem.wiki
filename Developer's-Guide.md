@@ -5,6 +5,8 @@ Want a new feature, found a bug, or have questions? Feel free to add to our issu
 
 We welcome any developer who enjoys the package enough to contribute! Please message me at evyn.machi@gmail.com if you want to be added as a contributor.
 
+Feel free to create a fork and open a PR!
+
 # Local Developing & Testing
 We prefer using [poetry](https://python-poetry.org/docs/) for building, testing, and publishing.
 
