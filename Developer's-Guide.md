@@ -42,22 +42,23 @@ When a PR is opened, we require the following in order to merge:
 # Release Process
 
 ## Release a New Version
-Say the current version of the package in [pypi](https://pypi.org/project/texasholdem/) is `0.6.2` and we want to release `0.7.0`. By convention, the versioning of the package should already be setup (See [version bumping](https://github.com/SirRender00/texasholdem/wiki/Developer's-Guide#version-bumping)).
+Say the current version of the package in [pypi](https://pypi.org/project/texasholdem/) is `0.6.2` and we want to release `0.7.0`.
 
 Then, we take the following steps:
 
-0. Bump all the versions in the package to the *next* release number (e.g. `0.8.0`) for the *next* release process (See [version bumping](https://github.com/SirRender00/texasholdem/wiki/Developer's-Guide#version-bumping) for all the places that need a version bump.)
-1. Push the commit right behind the version bump commit of the `main` branch to the new release branch `0.7` (**NOT `0.7.0`**).
-2. Create a Github release, tagging the HEAD of the `0.7` branch with the new tag `0.7.0`.
+1. Push the new release branch `0.7` with the commit we want to release.
+2. Bump all the versions in the package to the *next* release number (e.g. `0.7.0`) (See [version bumping](https://github.com/SirRender00/texasholdem/wiki/Developer's-Guide#version-bumping) for all the places that need a version bump.)
+3. Create a Github release, tagging the HEAD of the `0.7` branch with the new tag `0.7.0`.
     1. Make sure to review the changes since the last version and update the change log in the release. See the [previous releases](https://github.com/SirRender00/texasholdem/releases) for examples.
-3. Publish the release which should automatically upload to pypi via Github actions. 
+    2. Make sure as well to update the Changelog in the `README.md` and in `docs/index.rst`.
+4. Publish the release which should automatically upload to pypi via Github actions. 
 
 ## Version Bumping
 The following places in the package should be version bumped:
 
 1. `pyproject.toml`.
-1. `README.md` has a few spots in the overview of the package to bump, all in links and text.
-2. `docs/conf.py` under the `release` variable.
+2. `README.md` has a few spots in the overview of the package to bump, all in links and text.
+3. `docs/conf.py` under the `release` variable.
 
 Note: we are working on making this an automatic process.
 
@@ -66,7 +67,8 @@ Say after we have just released `0.7.0`, we need to fix a bug introduced in vers
 
 1. Create a fix based off the `0.6` release branch (which should have the tag `0.6.2` on the latest commit) and create a PR against the same.
 2. Wait until your fix PR has completed the Github checks.
-    1. Create PRs with the fix cherry-picked against all release branches >= `0.6` and including `main`.
-    2. For each release branch / PR, add a version bump commit for that branch (e.g.`0.6.2` -> `0.6.3` for the `0.6` branch, `0.7.{n}` -> `0.7.{n+1}` for the `0.7` branch. **DO NOT VERSION BUMP THE MAIN BRANCH.**
-    3. Merge the PRs once all the checks complete.
+    1. In order, create PRs with the fix cherry-picked against all release branches >= `0.6` and including `main`.
+    2. For each release branch / PR, add a version bump commit for that branch (e.g.`0.6.2` -> `0.6.3` for the `0.6` branch, `0.7.{n}` -> `0.7.{n+1}` for the `0.7` branch. 
+    3. Merge the PR once all the checks complete.
+    4. Cherry-pick the fix and make a new PR against the next release branch.
 3. Create Github releases for each release branch with the corresponding release number.
